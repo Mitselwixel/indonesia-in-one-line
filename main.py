@@ -2,7 +2,7 @@
 
 Builds the 235-character one-line answer from three clauses
 (Bromo sunrise, Padang rendang, Raja Ampat sand), validates its
-exact length, then prints it and saves it to output/answer.txt.
+exact length, then prints it and saves it to /output/entry.txt.
 
 The three travel moments are kept as separate clauses and joined
 at build time, so the line stays readable while its length is
@@ -37,9 +37,10 @@ def main():
             "length mismatch: got %d, expected %d" % (len(line), EXPECTED_LENGTH)
         )
     print(line)
-    os.makedirs("output", exist_ok=True)
-    with open(os.path.join("output", "answer.txt"), "w", encoding="utf-8") as fh:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(line + "\n")
+    os.chmod("/output/entry.txt", 0o644)
 
 
 if __name__ == "__main__":
