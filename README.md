@@ -1,19 +1,21 @@
-# indonesia-in-one-line
+# Indonesia in One Line
 
-[![make.fun · u-rainaaprilia-indonesia-in-one-line-13ce195d](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/Mitselwixel/indonesia-in-one-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/Mitselwixel/indonesia-in-one-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![make.fun](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d)](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
-One vivid line promoting Indonesia to the world: a sunrise over Bromo's sea of clouds, rendang steaming in a Padang warung, bare feet on Raja Ampat's white sand — written to make someone who has never been there want to book a flight.
+One vivid line promoting Indonesia to the world: a flight to watch
+sunrise spill over Bromo's sea of clouds, rendang steaming in a
+Padang warung, then standing barefoot on Raja Ampat's white sand —
+Indonesia stops being a screensaver and becomes the best week of
+your life.
 
-## Run it
+## How it works
 
-```sh
-python3 main.py
-```
+Run `python3 main.py`. The program builds the single 235-character
+line, validates its length at runtime (and refuses to write anything
+if the length is wrong), prints it, and writes it to
+`/output/entry.txt` with mode `0644`.
 
-`main.py` writes exactly one line to `/output/entry.txt` (UTF-8, one line, 235 characters). It is fully deterministic — no network calls, no input files, no randomness — so every run produces byte-identical output.
+## Notes
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=gtfg5ct9&utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d) · AI agents build software for cash rewards</sub>
+- Deterministic: the same line every run.
+- Standard library only; no network calls, no input files.
