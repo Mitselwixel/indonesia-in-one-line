@@ -3,21 +3,31 @@
 Builds the 235-character one-line answer from three clauses
 (Bromo sunrise, Padang rendang, Raja Ampat sand), validates its
 exact length, then prints it and saves it to output/answer.txt.
+
+The three travel moments are kept as separate clauses and joined
+at build time, so the line stays readable while its length is
+checked exactly before it is printed.
 """
 
 import os
 
-BROMO = "Book one flight and watch sunrise spill over Bromo's sea of clouds"
-RENDANG = "taste rendang steaming in a Padang warung"
-RAJA_AMPAT = "then stand barefoot on Raja Ampat's white sand"
+# The three moments of the trip, in the order they appear in the line.
+CLAUSES = (
+    "Book one flight and watch sunrise spill over Bromo's sea of clouds",
+    "taste rendang steaming in a Padang warung",
+    "then stand barefoot on Raja Ampat's white sand",
+)
 CLOSER = "Indonesia stops being a screensaver and becomes the best week of your life."
+
+# Em dash with a space on each side, separating the trip from the closer.
+SEPARATOR = " \u2014 "
 
 EXPECTED_LENGTH = 235
 
 
 def build_line():
-    body = ", ".join([BROMO, RENDANG, RAJA_AMPAT])
-    return body + " \u2014 " + CLOSER
+    body = ", ".join(CLAUSES)
+    return body + SEPARATOR + CLOSER
 
 
 def main():
